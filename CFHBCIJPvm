@@ -1,0 +1,12 @@
+import random
+
+def generate_password(length):
+    chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890!@#$%^&*'
+    password = ''
+    for i in range(length):
+        password += random.choice(chars)
+    return password
+
+password_length = random.randint(10, 20)
+new_password = generate_password(password_length)
+print(f"Your new password is: {new_password}")
